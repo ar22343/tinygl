@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="tinygl/tinygl.vcxproj" Id="4e13675f-8a41-487d-87f8-34015eff966b" />
+</Solution>

@@ -1,0 +1,7 @@
+This document provides explanations for every error code in tinygl.
+
+001 : unable to initialize glfw correctly
+002 : unable to create window correctly
+003 : unable to initialize glew correctly
+004 : unable to open shader file
+005 : buffer pointer set as null while reading shader file
